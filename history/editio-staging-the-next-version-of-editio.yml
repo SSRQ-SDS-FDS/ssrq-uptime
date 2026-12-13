@@ -1,7 +1,7 @@
 url: https://staging.editio.ssrq-online.ch/
-status: degraded
+status: up
 code: 200
-responseTime: 56169
-lastUpdated: 2026-12-13T08:12:28.435Z
+responseTime: 872
+lastUpdated: 2026-12-13T09:54:43.134Z
 startTime: 2025-08-26T11:37:09.872Z
 generator: Upptime <https://github.com/upptime/upptime>
