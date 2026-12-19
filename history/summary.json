@@ -73,17 +73,17 @@
     "url": "https://staging.editio.ssrq-online.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/staging.editio.ssrq-online.ch.ico",
     "slug": "editio-staging-the-next-version-of-editio",
-    "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "94.38%",
-    "uptimeMonth": "98.71%",
-    "uptimeYear": "99.42%",
-    "time": 1555,
-    "timeDay": 21703,
-    "timeWeek": 16995,
-    "timeMonth": 5459,
-    "timeYear": 1759,
+    "status": "up",
+    "uptime": "99.52%",
+    "uptimeDay": "83.18%",
+    "uptimeWeek": "91.98%",
+    "uptimeMonth": "98.15%",
+    "uptimeYear": "99.37%",
+    "time": 1565,
+    "timeDay": 13697,
+    "timeWeek": 15739,
+    "timeMonth": 5466,
+    "timeYear": 1770,
     "dailyMinutesDown": {
       "2026-01-12": 28,
       "2026-04-08": 55,
@@ -97,7 +97,7 @@
       "2026-10-14": 1434,
       "2026-12-13": 102,
       "2026-12-15": 464,
-      "2026-12-19": 0
+      "2026-12-19": 242
     }
   },
   {
