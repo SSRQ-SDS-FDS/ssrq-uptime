@@ -12,7 +12,7 @@
     "uptimeYear": "99.98%",
     "time": 1195,
     "timeDay": 867,
-    "timeWeek": 1279,
+    "timeWeek": 1247,
     "timeMonth": 1194,
     "timeYear": 1177,
     "dailyMinutesDown": {
@@ -33,7 +33,7 @@
     "uptimeYear": "99.84%",
     "time": 1821,
     "timeDay": 560,
-    "timeWeek": 853,
+    "timeWeek": 834,
     "timeMonth": 771,
     "timeYear": 1410,
     "dailyMinutesDown": {
@@ -63,7 +63,7 @@
     "uptimeYear": "100.00%",
     "time": 1099,
     "timeDay": 1134,
-    "timeWeek": 1228,
+    "timeWeek": 1219,
     "timeMonth": 1208,
     "timeYear": 1099,
     "dailyMinutesDown": {}
@@ -73,15 +73,15 @@
     "url": "https://staging.editio.ssrq-online.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/staging.editio.ssrq-online.ch.ico",
     "slug": "editio-staging-the-next-version-of-editio",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "92.99%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "97.59%",
     "uptimeMonth": "98.15%",
     "uptimeYear": "99.37%",
-    "time": 1658,
+    "time": 1660,
     "timeDay": 663,
-    "timeWeek": 14780,
+    "timeWeek": 11374,
     "timeMonth": 6927,
     "timeYear": 1894,
     "dailyMinutesDown": {
@@ -97,7 +97,8 @@
       "2026-10-14": 1434,
       "2026-12-13": 102,
       "2026-12-15": 464,
-      "2026-12-19": 242
+      "2026-12-19": 242,
+      "2026-12-22": 0
     }
   },
   {
@@ -113,7 +114,7 @@
     "uptimeYear": "99.98%",
     "time": 855,
     "timeDay": 570,
-    "timeWeek": 953,
+    "timeWeek": 930,
     "timeMonth": 887,
     "timeYear": 845,
     "dailyMinutesDown": {
@@ -134,7 +135,7 @@
     "uptimeYear": "99.98%",
     "time": 639,
     "timeDay": 494,
-    "timeWeek": 672,
+    "timeWeek": 651,
     "timeMonth": 1280,
     "timeYear": 650,
     "dailyMinutesDown": {
@@ -155,7 +156,7 @@
     "uptimeYear": "100.00%",
     "time": 339,
     "timeDay": 259,
-    "timeWeek": 406,
+    "timeWeek": 418,
     "timeMonth": 361,
     "timeYear": 339,
     "dailyMinutesDown": {}
@@ -166,14 +167,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/personae.ssrq-sds-fds.ch.ico",
     "slug": "ssrq-persons-db",
     "status": "up",
-    "uptime": "97.62%",
+    "uptime": "97.63%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.92%",
     "time": 1260,
     "timeDay": 471,
-    "timeWeek": 762,
+    "timeWeek": 752,
     "timeMonth": 711,
     "timeYear": 1392,
     "dailyMinutesDown": {
@@ -217,7 +218,7 @@
     "uptimeYear": "99.93%",
     "time": 965,
     "timeDay": 579,
-    "timeWeek": 766,
+    "timeWeek": 757,
     "timeMonth": 1232,
     "timeYear": 966,
     "dailyMinutesDown": {
@@ -238,7 +239,7 @@
     "uptimeYear": "99.93%",
     "time": 1385,
     "timeDay": 669,
-    "timeWeek": 801,
+    "timeWeek": 775,
     "timeMonth": 727,
     "timeYear": 1372,
     "dailyMinutesDown": {
@@ -259,7 +260,7 @@
     "uptimeYear": "99.92%",
     "time": 1306,
     "timeDay": 1151,
-    "timeWeek": 1375,
+    "timeWeek": 1333,
     "timeMonth": 1244,
     "timeYear": 1193,
     "dailyMinutesDown": {
