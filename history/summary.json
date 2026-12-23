@@ -14,7 +14,7 @@
     "timeDay": 867,
     "timeWeek": 1247,
     "timeMonth": 1194,
-    "timeYear": 1177,
+    "timeYear": 1178,
     "dailyMinutesDown": {
       "2026-05-22": 66,
       "2026-06-07": 41
@@ -73,17 +73,17 @@
     "url": "https://staging.editio.ssrq-online.ch/",
     "icon": "https://icons.duckduckgo.com/ip3/staging.editio.ssrq-online.ch.ico",
     "slug": "editio-staging-the-next-version-of-editio",
-    "status": "down",
-    "uptime": "99.52%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "97.59%",
-    "uptimeMonth": "98.15%",
-    "uptimeYear": "99.37%",
-    "time": 1660,
-    "timeDay": 663,
-    "timeWeek": 11374,
-    "timeMonth": 6927,
-    "timeYear": 1894,
+    "status": "up",
+    "uptime": "99.49%",
+    "uptimeDay": "83.18%",
+    "uptimeWeek": "95.19%",
+    "uptimeMonth": "97.60%",
+    "uptimeYear": "99.33%",
+    "time": 1662,
+    "timeDay": 1081,
+    "timeWeek": 10276,
+    "timeMonth": 6762,
+    "timeYear": 1896,
     "dailyMinutesDown": {
       "2026-01-12": 28,
       "2026-04-08": 55,
@@ -98,7 +98,8 @@
       "2026-12-13": 102,
       "2026-12-15": 464,
       "2026-12-19": 242,
-      "2026-12-22": 0
+      "2026-12-23": 95,
+      "2026-12-22": 147
     }
   },
   {
@@ -176,7 +177,7 @@
     "timeDay": 471,
     "timeWeek": 752,
     "timeMonth": 711,
-    "timeYear": 1392,
+    "timeYear": 1393,
     "dailyMinutesDown": {
       "2026-02-02": 263,
       "2026-03-23": 24,
@@ -262,7 +263,7 @@
     "timeDay": 1151,
     "timeWeek": 1333,
     "timeMonth": 1244,
-    "timeYear": 1193,
+    "timeYear": 1194,
     "dailyMinutesDown": {
       "2025-12-24": 44,
       "2026-05-22": 64,
